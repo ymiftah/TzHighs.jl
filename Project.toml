@@ -1,0 +1,31 @@
+name = "TzHighs"
+uuid = "8fb60575-cab8-443c-a274-3bc28fa59c29"
+version = "0.1.0"
+
+[deps]
+TZ_HiGHS_jll = "1a46f0e3-e3e9-5b5d-a29f-726b80c4a04e"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+MathOptIIS = "8c4f8055-bd93-4160-a86b-a0c04941dbff"
+MathOptInterface = "b8f27783-ece8-5eb3-8dc8-9495eed66fee"
+OpenBLAS32_jll = "656ef2d0-ae68-5445-9ca0-591084a874a2"
+PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+
+[compat]
+TZ_HiGHS_jll = "=1.16.1"
+LinearAlgebra = "1"
+MathOptIIS = "0.2"
+MathOptInterface = "1.34"
+OpenBLAS32_jll = "0.3.24"
+ParallelTestRunner = "2.4.2"
+PrecompileTools = "1"
+SparseArrays = "1"
+Test = "1"
+julia = "1.10"
+
+[extras]
+ParallelTestRunner = "d3525ed8-44d0-4b2c-a655-542cee43accc"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["ParallelTestRunner", "Test"]

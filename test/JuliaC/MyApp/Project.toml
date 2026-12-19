@@ -1,0 +1,10 @@
+name = "MyApp"
+uuid = "4076af6c-e467-56ae-b986-b466b2749574"
+
+[deps]
+TzHighs = "8fb60575-cab8-443c-a274-3bc28fa59c29"
+MathOptInterface = "b8f27783-ece8-5eb3-8dc8-9495eed66fee"
+
+[compat]
+TzHighs = "0.1"
+MathOptInterface = "1"
